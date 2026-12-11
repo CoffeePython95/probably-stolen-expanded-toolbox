@@ -34,7 +34,7 @@ No build tools are needed.
 
 4. Start the game, open **Mods**, trust/enable **Expanded Toolbox**, and restart.
 
-The mod targets **Probably Stolen 0.46D**. Since it changes item creation,
+The mod targets **Probably Stolen 1.0.1.5**. Since it changes item creation,
 disabling it requires a restart.
 
 ## Build from source
